@@ -69,7 +69,7 @@ export default function EarlyAccessPage() {
                 </div>
             </section>
 
-            <footer className="mx-auto mt-20 w-full max-w-5xl text-xs text-[#555555]">
+            <footer className="mx-auto mt-20 w-full max-w-5xl text-sm text-[#555555]">
                 ©2026 Docsmith. All rights reserved.
             </footer>
         </main>

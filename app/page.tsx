@@ -324,7 +324,7 @@ export default function Home() {
       </aside>
 
       {/* Footer */}
-      <footer className="pb-2 pt-1 text-[1.05rem] tracking-[-0.02em] text-[#6f6f6f] lg:col-start-1 lg:row-start-1 lg:mt-0 lg:self-end lg:pb-4 lg:pl-12">
+      <footer className="pb-2 pt-1 text-sm tracking-[-0.02em] text-[#6f6f6f] lg:col-start-1 lg:row-start-1 lg:mt-0 lg:self-end lg:pb-4 lg:pl-12">
         &copy;2026 Docsmith. All rights reserved.
       </footer>
 
